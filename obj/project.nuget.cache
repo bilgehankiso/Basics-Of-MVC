@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "ebZy0GZdnl0hxNcc2k+MajLC9eslmB6oCrIlS1BpV7SyByCmy/3u6I9+snNVqk+mY0RJsKANstKV+daBpdKxoQ==",
+  "success": true,
+  "projectFilePath": "/Users/bilgehan/Documents/Projects/MVC Trainings/mvctrainings/mvctrainings.csproj",
+  "expectedPackageFiles": [
+    "/Users/bilgehan/.nuget/packages/microsoft.netcore.app.ref/6.0.31/microsoft.netcore.app.ref.6.0.31.nupkg.sha512",
+    "/Users/bilgehan/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.31/microsoft.aspnetcore.app.ref.6.0.31.nupkg.sha512",
+    "/Users/bilgehan/.nuget/packages/microsoft.netcore.app.host.osx-arm64/6.0.31/microsoft.netcore.app.host.osx-arm64.6.0.31.nupkg.sha512"
+  ],
+  "logs": []
+}
